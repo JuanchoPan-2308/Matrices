@@ -1,0 +1,27 @@
+Año 2023:
+	El ingreso total de Microsoft fue: 11000
+	El ingreso total de Apple fue: 5100
+	El ingreso total de Google fue: 5200
+	El ingreso total de Warner fue: 5400
+	El ingreso total de Disney fue: 4500
+
+Año 2024:
+	El ingreso total de Microsoft fue: 12900
+	El ingreso total de Apple fue: 5600
+	El ingreso total de Google fue: 6600
+	El ingreso total de Warner fue: 8800
+	El ingreso total de Disney fue: 7500
+
+Año 2025:
+	El ingreso total de Microsoft fue: 12000
+	El ingreso total de Apple fue: 9400
+	El ingreso total de Google fue: 10300
+	El ingreso total de Warner fue: 10800
+	El ingreso total de Disney fue: 9900
+
+Total conjunto (3 años):
+	El total de Microsoft fue: 35900
+	El total de Apple fue: 20100
+	El total de Google fue: 22100
+	El total de Warner fue: 25000
+	El total de Disney fue: 21900
